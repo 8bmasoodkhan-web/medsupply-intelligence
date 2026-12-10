@@ -1,0 +1,12 @@
+{
+  "name": "medsupply-intelligence",
+  "version": "0.1.0",
+  "description": "AI-assisted medicine supply intelligence: predicts stockouts, expiry waste and redistribution using simulated data.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "demo": "node src/demo.js",
+    "start": "node server.js"
+  },
+  "license": "MIT"
+}
